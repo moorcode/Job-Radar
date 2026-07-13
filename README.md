@@ -1,4 +1,4 @@
-# Jobs Radar Dashboard
+# Jobs Radar
 
 A live dashboard that tracks whether specific support-flavored roles (Technical Support Engineer, Customer Support Engineer, Support Engineer, Product Specialist, Implementation Engineer, etc.) are currently open at a curated list of tech companies — Ashby, Adyen, Datadog, Fin, Figma, Linear, Notion, Pendo, Postman, Replit, Salesforce, Stripe, Uber, Vercel — pulled live from each company's public job board API (Ashby, Greenhouse, or Workday).
 
